@@ -6,4 +6,4 @@
 <p>Henan University of Technology (2020 - 2024) - Internet of Things Engineering</p>
 <hr>
 <h3>🚀 Technical Stack</h3>
-<p> Front-end: HTML5, CSS3, JavaScript (ES6+), React, Ant Design</p>
+<h3> [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lcsy1234&hide=vue,css,html,smarty&layout=compact&title_color=007bff&text_color=e7e7e7&icon_color=007bff&bg_color=171c28)](https://github.com/anuraghazra/github-readme-stats)</h3>
